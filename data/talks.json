@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Scaling Distributed Systems with Rust",
+    "speakers": ["Alice Johnson"],
+    "categories": ["Distributed Systems", "Rust"],
+    "duration": "1 hour",
+    "description": "Explore techniques for building scalable, high-performance distributed systems using the Rust programming language, focusing on memory safety and concurrency.",
+    "start": "10:00 AM",
+    "end": "11:00 AM"
+  },
+  {
+    "id": 2,
+    "title": "Advanced GraphQL Architectures",
+    "speakers": ["Bob Smith", "Charlie Davis"],
+    "categories": ["GraphQL", "Backend", "API"],
+    "duration": "1 hour",
+    "description": "Learn about schema stitching, federation, and caching strategies for large-scale GraphQL deployments in production environments.",
+    "start": "11:10 AM",
+    "end": "12:10 PM"
+  },
+  {
+    "id": 3,
+    "title": "Mastering CSS Container Queries",
+    "speakers": ["Diana Prince"],
+    "categories": ["Frontend", "CSS"],
+    "duration": "1 hour",
+    "description": "Take responsive design to the next level with CSS Container Queries, allowing components to adapt based on their parent container's size.",
+    "start": "12:20 PM",
+    "end": "1:20 PM"
+  },
+  {
+    "id": 4,
+    "title": "Machine Learning in the Browser",
+    "speakers": ["Edward Norton"],
+    "categories": ["ML", "JavaScript", "TensorFlow.js"],
+    "duration": "1 hour",
+    "description": "Building and deploying machine learning models directly in the browser using TensorFlow.js for real-time interaction and privacy.",
+    "start": "2:20 PM",
+    "end": "3:20 PM"
+  },
+  {
+    "id": 5,
+    "title": "Securing Your Node.js Supply Chain",
+    "speakers": ["Fiona Gallagher", "George Costanza"],
+    "categories": ["Security", "Node.js"],
+    "duration": "1 hour",
+    "description": "Best practices for identifying and mitigating security risks in your NPM dependencies and continuous integration pipelines.",
+    "start": "3:30 PM",
+    "end": "4:30 PM"
+  },
+  {
+    "id": 6,
+    "title": "The Future of WebAssembly (Wasm)",
+    "speakers": ["Hannah Abbott"],
+    "categories": ["Wasm", "Web"],
+    "duration": "1 hour",
+    "description": "A deep dive into the latest developments in WebAssembly, including the Component Model and its impact on the future of web applications.",
+    "start": "4:40 PM",
+    "end": "5:40 PM"
+  }
+]
